@@ -11,4 +11,4 @@ CREATE TABLE IF NOT EXISTS usuarios (
 
 INSERT INTO usuarios (nome, email, senha, tipo_usuario) VALUES
 ('Administrador do Sistema', 'admin@email.com', 'admin123', 'admin'),
-('Marlon Silva', 'marlon@email.com', 'senha123', 'comum');
+('Matheus Henriques', 'matheus@email.com', 'senha123', 'comum');

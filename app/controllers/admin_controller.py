@@ -1,7 +1,8 @@
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from app.models.user import User
 
-admin_bp = Blueprint('admin', name)
+admin_bp = Blueprint('admin', __name__)
+
 
 @admin_bp.route('/admin/usuarios')
 def lista_usuarios():
